@@ -21,14 +21,7 @@ Estudiante de Ingeniería en Sistemas de Información, con foco en desarrollo we
 
 ## Mi actividad en GitHub
 
-<div align="center">
-  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="32%" alt="Estadísticas de GitHub"/>
-  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" alt="Lenguajes más usados"/>
-  <img src="profile-summary-card-output/tokyonight/4-productive-time.svg" width="32%" alt="Horario de commits"/>
-  <br/>
-  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="Contribuciones del último año"/>
-</div>
-
+<div align="center"> <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="32%" alt="Estadísticas de GitHub"/> <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" alt="Lenguajes más usados"/> <img src="profile-summary-card-output/tokyonight/4-productive-time.svg" width="32%" alt="Horario de commits"/> <br/> <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="Contribuciones del último año"/> </div> <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelCufre/AngelCufre/output/github-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AngelCufre/AngelCufre/output/github-snake.svg" /> <img alt="Calendario de contribuciones" src="https://raw.githubusercontent.com/AngelCufre/AngelCufre/output/github-snake-dark.svg" /> </picture> </div>
 <!--
 ## 🚀 Proyectos destacados
 Sacá las marcas de comentario y completá con tus proyectos:
