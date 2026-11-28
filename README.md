@@ -22,15 +22,7 @@ Estudiante de Ingeniería en Sistemas de Información, con foco en desarrollo we
 ## Mi actividad en GitHub
 
 <div align="center"> <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="32%" alt="Estadísticas de GitHub"/> <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" alt="Lenguajes más usados"/> <img src="profile-summary-card-output/tokyonight/4-productive-time.svg" width="32%" alt="Horario de commits"/> <br/> <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="Contribuciones del último año"/> </div> <div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AngelCufre/AngelCufre/output/github-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AngelCufre/AngelCufre/output/github-snake.svg" /> <img alt="Calendario de contribuciones" src="https://raw.githubusercontent.com/AngelCufre/AngelCufre/output/github-snake-dark.svg" /> </picture> </div>
-<!--
-## 🚀 Proyectos destacados
-Sacá las marcas de comentario y completá con tus proyectos:
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [Nombre](https://github.com/AngelCufre/repo) | Qué hace, en una línea | React · Supabase · Vercel |
-| [Nombre](https://github.com/AngelCufre/repo) | Qué hace, en una línea | Python · pandas · scikit-learn |
--->
 ## Logros
 <div align="center"> <table> <tr> <td align="center" width="200"> <img src="assets/achievements/pull-shark.png" width="110" alt="Pull Shark Silver" title="Pull Shark (nivel Silver): se obtiene al fusionar pull requests en repositorios"/><br/> <b>Pull Shark</b><br/> <sub>Nivel Silver · pull requests fusionados</sub> </td> <td align="center" width="200"> <img src="assets/achievements/quickdraw.png" width="110" alt="Quickdraw" title="Quickdraw: se obtiene al cerrar un issue o pull request a los pocos minutos de abrirlo"/><br/> <b>Quickdraw</b><br/> <sub>Issue o PR cerrado en minutos</sub> </td> <td align="center" width="200"> <img src="assets/achievements/yolo.png" width="110" alt="YOLO" title="YOLO: se obtiene al fusionar un pull request sin revisión previa"/><br/> <b>YOLO</b><br/> <sub>PR fusionado sin revisión</sub> </td> </tr> </table> </div> <!-- **Otros logros** Sacá las marcas de comentario y completá, por ejemplo: - Hackatones, concursos o premios - Certificaciones y cursos - Proyectos destacados de la facultad -->
 
