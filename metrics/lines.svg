@@ -22,58 +22,50 @@
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Sep 27</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(79.7,0)">
+                            <g class="tick" opacity="1" transform="translate(89.75,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Oct 04</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(119.9,0)">
+                            <g class="tick" opacity="1" transform="translate(140,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Oct 11</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(160.09999999999997,0)">
+                            <g class="tick" opacity="1" transform="translate(190.25,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Oct 18</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(200.3,0)">
+                            <g class="tick" opacity="1" transform="translate(240.5,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Oct 25</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(240.5,0)">
+                            <g class="tick" opacity="1" transform="translate(290.75,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">November</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(280.7,0)">
+                            <g class="tick" opacity="1" transform="translate(341,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Nov 08</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(320.9,0)">
+                            <g class="tick" opacity="1" transform="translate(391.25,0)">
                                 <line stroke="currentColor" y2="6"/>
                                 <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Nov 15</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(361.1,0)">
-                                <line stroke="currentColor" y2="6"/>
-                                <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Nov 22</text>
-                            </g>
-                            <g class="tick" opacity="1" transform="translate(401.3,0)">
-                                <line stroke="currentColor" y2="6"/>
-                                <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Nov 29</text>
-                            </g>
                             <g class="tick" opacity="1" transform="translate(441.5,0)">
                                 <line stroke="currentColor" y2="6"/>
-                                <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Dec 06</text>
+                                <text fill="currentColor" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Nov 22</text>
                             </g>
                         </g>
                         <g transform="translate(39,0)" fill="none" font-size="10" font-family="sans-serif" text-anchor="end">
                             <path class="domain" stroke="currentColor" d="M-6,5.5H0.5V276.5H-6"/>
-                            <g class="tick" opacity="1" transform="translate(0,10.928324587226403)">
+                            <g class="tick" opacity="1" transform="translate(0,9.497670807453412)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">15k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,54.285549724817606)">
+                            <g class="tick" opacity="1" transform="translate(0,53.33178053830227)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">10k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,97.6427748624088)">
+                            <g class="tick" opacity="1" transform="translate(0,97.16589026915115)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">5.0k</text>
                             </g>
@@ -81,21 +73,21 @@
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">0.0</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,184.3572251375912)">
+                            <g class="tick" opacity="1" transform="translate(0,184.83410973084887)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">−5.0k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,227.71445027518237)">
+                            <g class="tick" opacity="1" transform="translate(0,228.6682194616977)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">−10k</text>
                             </g>
-                            <g class="tick" opacity="1" transform="translate(0,271.07167541277363)">
+                            <g class="tick" opacity="1" transform="translate(0,272.5023291925466)">
                                 <line stroke="currentColor" x2="-6"/>
                                 <text fill="currentColor" x="-9" dy="0.32em">−15k</text>
                             </g>
                         </g>
-                        <path d="M39,140.5L119.4,140.5L159.6,140.5L199.8,140.5L240,140.5L280.2,140.5L320.4,140.5L360.6,140.5L400.8,140.5L441,140.5L441,75.135L400.8,140.483L360.6,5L320.4,64.729L280.2,128.646L240,130.632L199.8,49.797L159.6,69.966L119.4,40.969L39,45.556Z" fill="rgb(63, 185, 80)"/>
-                        <path d="M39,140.5L119.4,140.5L159.6,140.5L199.8,140.5L240,140.5L280.2,140.5L320.4,140.5L360.6,140.5L400.8,140.5L441,140.5L441,174.501L400.8,140.517L360.6,158.355L320.4,142.087L280.2,142.677L240,140.569L199.8,158.927L159.6,143.57L119.4,144.558L39,143.717Z" fill="rgb(218, 54, 51)"/>
+                        <path d="M39,140.5L139.5,140.5L189.75,140.5L240,140.5L290.25,140.5L340.5,140.5L390.75,140.5L441,140.5L441,5L390.75,63.896L340.5,128.516L290.25,130.523L240,48.799L189.75,69.191L139.5,39.874L39,44.512Z" fill="rgb(63, 185, 80)"/>
+                        <path d="M39,140.5L139.5,140.5L189.75,140.5L240,140.5L290.25,140.5L340.5,140.5L390.75,140.5L441,140.5L441,158.156L390.75,142.104L340.5,142.7L290.25,140.57L240,159.129L189.75,143.603L139.5,144.603L39,143.752Z" fill="rgb(218, 54, 51)"/>
                     </svg>
                 </div>
             </section>
