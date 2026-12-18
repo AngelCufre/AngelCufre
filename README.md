@@ -1,7 +1,7 @@
 <h1 align="center">Angel Cufre</h1>
 
 <p align="center">
-  Estudiante de Ingeniería en Sistemas de Información<br/>
+  Ingeniero en Sistemas de Información<br/>
   Desarrollo web full-stack y ciencia de datos | Argentina
 </p>
 
