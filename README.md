@@ -17,7 +17,7 @@
 
 ## Sobre mí
 
-Estudiante de Ingeniería en Sistemas de Información, con foco en desarrollo web full-stack y ciencia de datos. Desarrollo aplicaciones con React, Node.js y PostgreSQL, y utilizo Python para análisis de datos y machine learning. 
+Ingeniero en Sistemas de Información, con foco en desarrollo web full-stack y ciencia de datos. Desarrollo aplicaciones con React, Node.js y PostgreSQL, y utilizo Python para análisis de datos y machine learning. 
 
 ## Mi actividad en GitHub
 
